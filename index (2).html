@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نوجوان خادم</title>
+<meta name="description" content="پایگاه فرهنگی، تربیتی و جهادی نوجوانان. ثبت‌نام خادمی ۱۰ تا ۱۵ سال و پیش‌ثبت‌نام اعتکاف دی‌ماه.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: شب لاجوردی + فیروزه‌ای + زر. ستاره هشت‌پر (گره‌چینی) زنده در هیرو، نورافکن دنبال‌کننده موس روی کارت‌ها */
+:root{--night:#0a1230;--deep:#101c46;--turq:#3fd8c3;--gold:#f4c95d;--paper:#eef0f6;--mute:#9aa6c8;--line:rgba(255,255,255,.13);--glass:rgba(255,255,255,.055);--bad:#ff8394;--ok:#5ee0a4;
+--display:'Lalezar','Vazirmatn',Tahoma,sans-serif;--body:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--paper);font-family:var(--body);line-height:1.95;font-size:16px;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;line-height:1.35}
+a{color:var(--turq)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:12px 26px;font:600 16px var(--body);cursor:pointer;text-decoration:none;transition:transform .15s,filter .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#2a2000}
+.btn.turq{background:var(--turq);color:#032a25}
+.btn.ghost{background:var(--glass);color:var(--paper);border:1px solid var(--line)}
+.btn.small{padding:6px 14px;font-size:14px;border-radius:10px}
+.btn.red{background:rgba(255,131,148,.16);color:var(--bad);border:1px solid rgba(255,131,148,.4)}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+.hidden{display:none!important}
+.eyebrow{color:var(--gold);font-size:14px;margin-bottom:6px}
+.h2{font-size:clamp(28px,4.4vw,44px)}
+.sub{color:var(--mute);max-width:62ch;margin:8px 0 30px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="page">
+
+<!-- ================= NAV ================= -->
+<style>
+#nav{position:sticky;top:0;z-index:30;background:rgba(10,18,48,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+#nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+#logo{display:flex;align-items:center;gap:10px;font:400 24px var(--display);color:var(--paper);text-decoration:none;user-select:none;-webkit-user-select:none}
+#logo svg{width:32px;height:32px;transition:transform .4s}
+#logo:active svg{transform:rotate(45deg) scale(.9)}
+#logo small{display:block;font:300 11px var(--body);color:var(--gold);margin-top:-8px}
+#nav nav{display:flex;gap:4px;align-items:center}
+#nav nav a{color:var(--paper);text-decoration:none;padding:6px 12px;border-radius:10px;font-size:15px}
+#nav nav a:hover{background:var(--glass)}
+#nav nav a.hot{color:var(--gold);display:inline-flex;align-items:center;gap:7px}
+#nav nav a.hot i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(244,201,93,.7)}100%{box-shadow:0 0 0 10px rgba(244,201,93,0)}}
+@media(max-width:820px){#nav nav a.opt{display:none}}
+</style>
+<header id="nav"><div class="wrap">
+  <a id="logo" href="#top" aria-label="نوجوان خادم">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#3fd8c3" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)" stroke="#f4c95d"/></g></svg>
+    <span>نوجوان خادم<small>فرهنگی، تربیتی، جهادی</small></span>
+  </a>
+  <nav>
+    <a class="opt" href="#committees">کمیته‌ها</a>
+    <a class="opt" href="#activities">فعالیت‌ها</a>
+    <a class="opt" href="#gallery">گالری</a>
+    <a class="opt hot" href="#etikaf"><i></i>اعتکاف دی‌ماه</a>
+    <a class="btn turq small" href="#register">ثبت‌نام خادمی</a>
+  </nav>
+</div></header>
+<div id="notice" class="hidden"></div>
+<style>
+#notice{background:linear-gradient(90deg,rgba(244,201,93,.2),rgba(63,216,195,.2));border-bottom:1px solid var(--line);padding:9px 20px;text-align:center;font-size:15px}
+</style>
+
+<!-- ================= HERO ================= -->
+<style>
+#top{position:relative;overflow:hidden;padding:84px 0 96px;background:radial-gradient(1000px 520px at 85% 0,#1a2d6e 0,transparent 60%),radial-gradient(700px 480px at 0 100%,rgba(63,216,195,.16),transparent 65%),var(--night)}
+#stars{position:absolute;inset:0;width:100%;height:100%;display:block}
+#top .wrap{position:relative;display:grid;grid-template-columns:1.2fr .95fr;gap:36px;align-items:center}
+@media(max-width:900px){#top .wrap{grid-template-columns:1fr}#top{padding:56px 0 64px}}
+#top h1{font-size:clamp(46px,9vw,98px);line-height:1.1}
+#top h1 em{font-style:normal;background:linear-gradient(100deg,var(--turq),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+#top p.lead{font-size:clamp(17px,2.2vw,20px);color:#cfd6ee;max-width:50ch;margin:18px 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.chip{border:1px solid var(--line);background:var(--glass);border-radius:999px;padding:4px 14px;font-size:14px;color:#cfd6ee}
+.chip b{color:var(--gold);font-weight:600}
+.hcard{border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));backdrop-filter:blur(14px);border-radius:26px;padding:24px;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+.hcard .tag{display:inline-block;background:var(--gold);color:#2a2000;font-size:12px;font-weight:800;padding:1px 12px;border-radius:999px}
+.hcard h3{font-size:26px;margin:10px 0 4px}
+.hcard p{margin:0 0 14px;color:#cdd4ee;font-size:15px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;direction:ltr;text-align:center}
+.cd div{background:rgba(8,14,38,.65);border:1px solid var(--line);border-radius:14px;padding:8px 2px}
+.cd b{display:block;font:400 30px/1.2 var(--display);color:var(--gold);font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;color:var(--mute)}
+.cdnote{font-size:13px;color:var(--mute);margin-top:10px;text-align:center}
+.hcard .eit{margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(8,14,38,.6);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.hcard .eit span{direction:ltr;font-family:ui-monospace,Menlo,monospace;color:var(--turq);font-size:14px}
+</style>
+<section id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">پایگاه فرهنگی، تربیتی و جهادی نوجوانان</div>
+      <h1>جمعِ نوجوانانِ <em>خادم</em></h1>
+      <p class="lead">کنار هم رشد می‌کنیم، رفاقت می‌سازیم، در برنامه‌های هیئتی و جهادی نقش می‌گیریم و برای اعتکاف آماده می‌شویم. ثبت‌نام خادمی برای ۱۰ تا ۱۵ سال باز است.</p>
+      <div class="ctas">
+        <a class="btn gold" href="#etikaf">پیش‌ثبت‌نام اعتکاف دی‌ماه</a>
+        <a class="btn ghost" href="#register">می‌خواهم خادم شوم</a>
+      </div>
+      <div class="chips"><span class="chip">خادمی <b id="chipAge">۱۰ تا ۱۵</b> سال</span><span class="chip">ثبت‌نام <b>آنلاین</b></span><span class="chip">با اطلاع <b>ولی</b></span></div>
+    </div>
+    <aside class="hcard" aria-label="اطلاعیه اعتکاف">
+      <span class="tag">اطلاعیه دی‌ماه</span>
+      <h3>اعتکاف دانش‌آموزی</h3>
+      <p>سه روز خلوت با خدا، کنار نوجوان‌های هم‌سن‌وسال خودت. زمان باقی‌مانده تا آغاز ثبت‌نام رسمی:</p>
+      <div class="cd" data-cd><div><b data-u="d">۰۰</b><span>روز</span></div><div><b data-u="h">۰۰</b><span>ساعت</span></div><div><b data-u="m">۰۰</b><span>دقیقه</span></div><div><b data-u="s">۰۰</b><span>ثانیه</span></div></div>
+      <div class="cdnote" data-cdnote></div>
+      <div class="eit"><span>@nojavan_khadem</span><a class="btn turq small" href="https://eitaa.com/nojavan_khadem" target="_blank" rel="noopener">ورود به کانال</a></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<style>
+.rib{border-block:1px solid var(--line);background:rgba(16,28,70,.55);overflow:hidden;white-space:nowrap;direction:ltr}
+.rib div{display:inline-flex;gap:34px;padding:14px 0;animation:mq 38s linear infinite;font:400 26px var(--display);color:#cfd6ee}
+.rib span{display:inline-flex;align-items:center;gap:34px}
+.rib span::after{content:"";width:14px;height:14px;background:var(--gold);transform:rotate(45deg);border-radius:2px;flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="rib" aria-hidden="true"><div id="rib"></div></div>
+
+<!-- ================= ETIKAF ================= -->
+<style>
+#etikaf{padding:84px 0}
+.etk{display:grid;grid-template-columns:1fr 1fr;border-radius:30px;overflow:hidden;border:1px solid rgba(244,201,93,.4);box-shadow:0 40px 100px rgba(0,0,0,.4)}
+@media(max-width:880px){.etk{grid-template-columns:1fr}}
+.etk .l{background:linear-gradient(150deg,#f4c95d 0%,#e29b2a 55%,#c9701a 100%);color:#2a1700;padding:38px;position:relative;overflow:hidden}
+.etk .l::after{content:"";position:absolute;width:320px;height:320px;inset:auto auto -120px -100px;border-radius:50%;background:rgba(255,255,255,.22);filter:blur(30px)}
+.etk .l>*{position:relative;z-index:1}
+.etk .l .tag{display:inline-block;background:rgba(10,18,48,.85);color:var(--gold);font-size:12px;font-weight:800;padding:2px 14px;border-radius:999px}
+.etk .l h2{font-size:clamp(28px,4vw,40px);margin:12px 0 10px}
+.etk .l p{margin:0 0 14px;font-size:15px}
+.etk .l ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px;font-weight:600;font-size:15px}
+.etk .l li{display:flex;gap:10px;align-items:flex-start}
+.etk .l li svg{width:20px;height:20px;flex:none;margin-top:5px}
+.etk .cd div{background:rgba(10,18,48,.82)}
+.etk .cdnote{color:#3d2a00}
+.etk .r{background:linear-gradient(160deg,#101c46,#0a1230);padding:38px}
+.etk .r h3{font-size:28px}
+.etk .r .stepsub{margin-bottom:6px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg div{padding:11px;border-radius:13px;border:1.5px solid var(--line);background:rgba(8,14,38,.65);text-align:center;font-weight:600;font-size:14px;transition:.15s}
+.seg input:checked+div{border-color:var(--gold);background:rgba(244,201,93,.14);color:var(--gold)}
+.seg input:focus-visible+div{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+<section id="etikaf"><div class="wrap">
+  <div class="etk">
+    <div class="l">
+      <span class="tag">ویژه نوجوانان و دانش‌آموزان</span>
+      <h2>اعتکاف بزرگ دانش‌آموزی</h2>
+      <p>ثبت‌نام رسمی اعتکاف معنوی «نوجوان خادم» از ابتدای دی‌ماه آغاز می‌شود. همین حالا پیش‌ثبت‌نام کن تا وقتی ظرفیت باز شد، در اولویت باشی و لینک تکمیل ثبت‌نام در ایتا برایت فرستاده شود.</p>
+      <ul>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="#2a1700" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>فضای صمیمی و حضور مربیان جوان</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="#2a1700" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>کارگاه‌های مهارتی، پاسخ به شبهات و حلقه‌های معرفت</li>
+        <li><svg viewBox="0 0 20 20" fill="none" stroke="#2a1700" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>تخفیف ویژه برای خادمین فعال مجموعه</li>
+      </ul>
+      <div class="cd" data-cd><div><b data-u="d">۰۰</b><span>روز</span></div><div><b data-u="h">۰۰</b><span>ساعت</span></div><div><b data-u="m">۰۰</b><span>دقیقه</span></div><div><b data-u="s">۰۰</b><span>ثانیه</span></div></div>
+      <div class="cdnote" data-cdnote></div>
+    </div>
+    <div class="r">
+      <h3>فرم پیش‌ثبت‌نام اعتکاف</h3>
+      <div class="stepsub">بعد از ثبت، یک کد رهگیری می‌گیری.</div>
+      <form id="etkForm" novalidate autocomplete="off">
+        <label class="f" for="eName">نام و نام خانوادگی *</label>
+        <input class="in" id="eName" maxlength="80"><div class="err" id="eeName"></div>
+        <div class="row2">
+          <div><label class="f" for="eGrade">پایه تحصیلی *</label>
+            <select class="in" id="eGrade"><option value="">انتخاب کن</option><option>هفتم</option><option>هشتم</option><option>نهم</option><option>دهم</option><option>یازدهم</option><option>دوازدهم</option></select><div class="err" id="eeGrade"></div></div>
+          <div><label class="f" for="ePhone">موبایل (دارای ایتا) *</label><input class="in" id="ePhone" inputmode="tel" dir="ltr" placeholder="09123456789" maxlength="14"><div class="err" id="eePhone"></div></div>
+        </div>
+        <label class="f" id="lRole">نحوه حضور</label>
+        <div class="seg" role="radiogroup" aria-labelledby="lRole">
+          <label><input type="radio" name="eRole" value="معتکف (شرکت‌کننده)" checked><div>معتکف (شرکت‌کننده)</div></label>
+          <label><input type="radio" name="eRole" value="خادم اجرایی اعتکاف"><div>خادم اجرایی اعتکاف</div></label>
+        </div>
+        <label class="consent"><input type="checkbox" id="eConsent"><span>پدر یا مادر از این پیش‌ثبت‌نام آگاه است.</span></label>
+        <div class="err" id="eeConsent"></div>
+        <p style="margin:16px 0 0"><button class="btn gold" style="width:100%" type="submit" id="eSend">ثبت پیش‌ثبت‌نام اعتکاف</button></p>
+      </form>
+    </div>
+  </div>
+</div></section>
+
+<!-- ================= COMMITTEES ================= -->
+<style>
+#committees{padding:84px 0;background:linear-gradient(180deg,transparent,rgba(16,28,70,.7) 25%,rgba(16,28,70,.7) 75%,transparent)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.bento .cm{grid-column:span 2}
+.bento .cm:nth-child(1),.bento .cm:nth-child(2){grid-column:span 3}
+@media(max-width:860px){.bento .cm,.bento .cm:nth-child(1),.bento .cm:nth-child(2){grid-column:span 6}}
+.cm{position:relative;border:1px solid var(--line);background:var(--glass);border-radius:22px;padding:24px;overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s;text-align:right;color:inherit;font:inherit;width:100%}
+.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(63,216,195,.22),transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
+.spot:hover::before{opacity:1}
+.cm:hover{transform:translateY(-4px);border-color:rgba(63,216,195,.6)}
+.cm svg{width:46px;height:46px;margin-bottom:10px;position:relative}
+.cm h3{font-size:24px;position:relative}
+.cm p{margin:4px 0 14px;color:#c3cbe6;font-size:15px;position:relative}
+.cm .go{font-size:14px;color:var(--gold);font-weight:600;position:relative}
+</style>
+<section id="committees"><div class="wrap">
+  <div class="eyebrow">کمیته‌های خادمی</div>
+  <h2 class="h2">تو کدام کمیته می‌درخشی؟</h2>
+  <p class="sub">یکی را بزن تا در فرم ثبت‌نام خادمی برایت انتخاب شود.</p>
+  <div class="bento" id="bento"></div>
+</div></section>
+
+<!-- ================= REGISTER ================= -->
+<style>
+#register{padding:84px 0;background:radial-gradient(800px 400px at 15% 0,rgba(63,216,195,.13),transparent 60%)}
+.reg{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}
+@media(max-width:880px){.reg{grid-template-columns:1fr}}
+.panel{border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03));backdrop-filter:blur(12px);border-radius:26px;padding:28px}
+.prog{display:flex;gap:8px;margin-bottom:22px}
+.prog i{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;position:relative}
+.prog i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--turq),var(--gold));transform:scaleX(0);transform-origin:right;transition:transform .45s}
+.prog i.on::after{transform:scaleX(1)}
+.stepttl{font:400 26px var(--display);margin-bottom:2px}
+.stepsub{color:var(--mute);font-size:14px;margin-bottom:12px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 5px}
+label.f small{font-weight:300;color:var(--mute)}
+.in{width:100%;font:16px var(--body);color:var(--paper);background:rgba(8,14,38,.65);border:1.5px solid var(--line);border-radius:13px;padding:11px 14px;transition:border-color .2s,box-shadow .2s}
+select.in option{background:#0a1230}
+.in:focus{outline:none;border-color:var(--turq);box-shadow:0 0 0 4px rgba(63,216,195,.18)}
+.in.bad{border-color:var(--bad)}
+.in[dir=ltr]{text-align:right}
+.err{color:var(--bad);font-size:13px;min-height:20px;margin-top:2px}
+.agepick,.compick{display:flex;gap:8px;flex-wrap:wrap}
+.agepick button,.compick button{min-width:52px;min-height:44px;padding:0 14px;border-radius:13px;border:1.5px solid var(--line);background:rgba(8,14,38,.65);color:var(--paper);font:600 15px var(--body);cursor:pointer;transition:.15s}
+.agepick button{font-size:17px}
+.agepick button[aria-pressed="true"],.compick button[aria-pressed="true"]{background:var(--turq);color:#032a25;border-color:var(--turq)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+.review{display:grid;gap:8px;margin:6px 0 4px}
+.review div{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-radius:12px;background:rgba(8,14,38,.55);font-size:15px}
+.review span:first-child{color:var(--mute);flex:none}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px;color:#d0d7ee}
+.consent input{width:20px;height:20px;accent-color:var(--turq);margin-top:5px;flex:none}
+.hp{position:absolute;left:-9999px;opacity:0}
+.note-box{border-radius:14px;padding:12px 16px;font-size:14px;margin-top:16px;line-height:1.9}
+.note-box.warn{background:rgba(244,201,93,.1);border:1px solid rgba(244,201,93,.35)}
+.side ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.side li{display:flex;gap:10px;align-items:flex-start;color:#cdd4ee;font-size:15px}
+.side li svg{width:20px;height:20px;flex:none;margin-top:5px}
+textarea.in{resize:vertical}
+</style>
+<section id="register"><div class="wrap reg">
+  <div class="side">
+    <div class="eyebrow">ثبت‌نام خادمی</div>
+    <h2 class="h2">به جمع خادمین بپیوند</h2>
+    <p class="sub" style="margin-bottom:0">برای نوجوانان ۱۰ تا ۱۵ ساله. پدر یا مادر باید از ثبت‌نام آگاه باشد و در مرحله آخر رضایتش را تأیید کند.</p>
+    <ul>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="#3fd8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>اطلاعات فقط برای مسئولین کانون قابل مشاهده است.</li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="#3fd8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>بعد از ثبت، کد رهگیری خادمی می‌گیری.</li>
+      <li><svg viewBox="0 0 20 20" fill="none" stroke="#3fd8c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>شماره‌ها را می‌توانی با اعداد فارسی بنویسی.</li>
+    </ul>
+  </div>
+  <div class="panel" id="regPanel">
+    <div class="prog" id="prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    <form id="regForm" novalidate autocomplete="off">
+      <div data-step="1">
+        <div class="stepttl">اطلاعات نوجوان</div><div class="stepsub">مرحله ۱ از ۳</div>
+        <div class="row2">
+          <div><label class="f" for="fFirst">نام *</label><input class="in" id="fFirst" maxlength="40"><div class="err" id="eFirst"></div></div>
+          <div><label class="f" for="fLast">نام خانوادگی *</label><input class="in" id="fLast" maxlength="60"><div class="err" id="eLast"></div></div>
+        </div>
+        <label class="f" id="lAge">سن *</label>
+        <div class="agepick" id="agePick" role="group" aria-labelledby="lAge"></div>
+        <div class="err" id="eAge"></div>
+        <label class="f" id="lCom">کمیته مورد علاقه *</label>
+        <div class="compick" id="comPick" role="group" aria-labelledby="lCom"></div>
+        <div class="err" id="eCom"></div>
+        <label class="f" for="fCity">شهر <small>(اختیاری)</small></label>
+        <input class="in" id="fCity" maxlength="60">
+      </div>
+      <div data-step="2" class="hidden">
+        <div class="stepttl">اطلاعات ولی</div><div class="stepsub">مرحله ۲ از ۳</div>
+        <div class="row2">
+          <div><label class="f" for="fParent">نام پدر یا مادر *</label><input class="in" id="fParent" maxlength="80"><div class="err" id="eParent"></div></div>
+          <div><label class="f" for="fPPhone">موبایل ولی *</label><input class="in" id="fPPhone" inputmode="tel" dir="ltr" placeholder="09123456789" maxlength="14"><div class="err" id="ePPhone"></div></div>
+        </div>
+        <div class="row2">
+          <div><label class="f" for="fCPhone">موبایل نوجوان <small>(اختیاری)</small></label><input class="in" id="fCPhone" inputmode="tel" dir="ltr" maxlength="14"><div class="err" id="eCPhone"></div></div>
+          <div><label class="f" for="fEitaa">آیدی ایتا <small>(اختیاری)</small></label><input class="in" id="fEitaa" dir="ltr" placeholder="@id" maxlength="60"></div>
+        </div>
+      </div>
+      <div data-step="3" class="hidden">
+        <div class="stepttl">بررسی و ارسال</div><div class="stepsub">مرحله ۳ از ۳</div>
+        <div class="review" id="review"></div>
+        <label class="f" for="fNote">مهارت‌ها یا توضیحات <small>(اختیاری: عکاسی، تدوین، مداحی، اجرای صحنه، سابقه خادمی...)</small></label>
+        <textarea class="in" id="fNote" rows="3" maxlength="400"></textarea>
+        <input class="hp" id="fWebsite" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent"><input type="checkbox" id="fConsent"><span>پدر یا مادر از ثبت‌نام این نوجوان آگاه است و اطلاعات بالا را تأیید می‌کنم.</span></label>
+        <div class="err" id="eConsent"></div>
+      </div>
+      <div class="nav2">
+        <button class="btn ghost" type="button" id="bPrev" disabled>قبلی</button>
+        <button class="btn gold" type="submit" id="bNext">بعدی</button>
+      </div>
+    </form>
+    <div id="regClosed" class="note-box warn hidden">ثبت‌نام خادمی فعلاً بسته است. از کانال ایتا خبر بازشدن را دنبال کن.</div>
+  </div>
+</div></section>
+
+<!-- ================= ACTIVITIES ================= -->
+<style>
+#activities{padding:84px 0}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.fbtn{border:1px solid var(--line);background:var(--glass);color:var(--paper);border-radius:999px;padding:7px 18px;font:600 14px var(--body);cursor:pointer;transition:.15s}
+.fbtn[aria-pressed="true"]{background:var(--gold);color:#2a2000;border-color:var(--gold)}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.ac{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--glass);display:flex;flex-direction:column;position:relative;transition:transform .25s,border-color .25s}
+.ac:hover{transform:translateY(-5px);border-color:rgba(244,201,93,.55)}
+.ac .art{height:170px;position:relative;display:grid;place-items:center;overflow:hidden}
+.ac .art svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.ac .art svg.ic{width:76px;height:76px;position:relative}
+.ac .badge{position:absolute;top:14px;inset-inline-start:14px;background:rgba(10,18,48,.8);border:1px solid var(--line);font-size:12px;font-weight:700;padding:1px 12px;border-radius:999px;color:var(--gold)}
+.ac .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1;position:relative}
+.ac h3{font-size:23px}
+.ac p{margin:0;color:#c3cbe6;font-size:15px;flex:1}
+.ac a{align-self:flex-start;margin-top:8px;font-weight:600;font-size:14px;text-decoration:none}
+.ac a:hover{text-decoration:underline}
+</style>
+<section id="activities"><div class="wrap">
+  <div class="eyebrow">گزارش و برنامه‌ها</div>
+  <h2 class="h2">فعالیت‌های نوجوان خادم</h2>
+  <p class="sub">گزارش کامل هر برنامه در کانال ایتا منتشر می‌شود.</p>
+  <div class="fbar" id="fbar" role="group" aria-label="فیلتر فعالیت‌ها"></div>
+  <div class="acts" id="acts"></div>
+</div></section>
+
+<!-- ================= GALLERY ================= -->
+<style>
+#gallery{padding:84px 0;background:linear-gradient(180deg,transparent,rgba(16,28,70,.55))}
+.masonry{columns:3 240px;column-gap:14px}
+.shot{break-inside:avoid;margin:0 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--deep);cursor:zoom-in;position:relative}
+.shot img{width:100%;display:block;transition:transform .5s}
+.shot:hover img{transform:scale(1.04)}
+.shot figcaption{padding:10px 14px;font-size:14px;color:#cdd4ee}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;background:linear-gradient(135deg,rgba(63,216,195,.18),rgba(244,201,93,.12))}
+.ph.tall{aspect-ratio:3/4}
+.ph svg{width:56px;opacity:.75}
+.demo{position:absolute;top:10px;inset-inline-start:10px;font-size:12px;background:rgba(10,18,48,.75);border:1px solid var(--line);padding:1px 10px;border-radius:999px;color:var(--mute)}
+#lb{position:fixed;inset:0;background:rgba(4,8,22,.92);display:none;align-items:center;justify-content:center;z-index:80;padding:20px;cursor:zoom-out;flex-direction:column;gap:12px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:82vh;border-radius:14px}
+#lb p{margin:0;color:var(--mute)}
+</style>
+<section id="gallery"><div class="wrap">
+  <div class="eyebrow">گالری</div>
+  <h2 class="h2">لحظه‌های خادمیاران</h2>
+  <p class="sub">هر عکس را بزن تا بزرگ ببینی.</p>
+  <div class="masonry" id="masonry"></div>
+</div></section>
+
+<!-- ================= FAQ ================= -->
+<style>
+#faq{padding:84px 0}
+.qa{border:1px solid var(--line);border-radius:16px;background:var(--glass);margin-bottom:10px;overflow:hidden}
+.qa button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.qa button:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+.qa .pm{transition:transform .25s;color:var(--turq);font-size:22px;line-height:1}
+.qa.open .pm{transform:rotate(45deg)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{margin:0;padding:0 20px 18px;color:#c3cbe6;font-size:15px}
+</style>
+<section id="faq"><div class="wrap" style="max-width:780px">
+  <div class="eyebrow">پرسش‌ها</div>
+  <h2 class="h2" style="margin-bottom:24px">پاسخ چند سؤال رایج</h2>
+  <div id="faqList"></div>
+</div></section>
+
+<!-- ================= FOOTER ================= -->
+<style>
+footer{border-top:1px solid var(--line);padding:46px 0 30px;color:var(--mute);font-size:14px;background:rgba(5,9,26,.7)}
+footer .g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+@media(max-width:760px){footer .g{grid-template-columns:1fr}}
+footer .brand{font:400 28px var(--display);color:var(--paper)}
+footer h4{font-size:20px;color:var(--paper);margin-bottom:8px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .copy{text-align:center;padding-top:20px;font-size:13px}
+</style>
+<footer><div class="wrap">
+  <div class="g">
+    <div><div class="brand">نوجوان خادم</div><p style="margin:6px 0 0">پایگاه تربیتی، فرهنگی و جهادی نوجوانان دغدغه‌مند. همراه ما در مسیر بندگی، رفاقت و خدمت به مردم.</p></div>
+    <div><h4>دسترسی سریع</h4><ul><li><a href="#etikaf">پیش‌ثبت‌نام اعتکاف دی‌ماه</a></li><li><a href="#register">ثبت‌نام خادمی</a></li><li><a href="#committees">کمیته‌ها</a></li><li><a href="#activities">فعالیت‌ها</a></li></ul></div>
+    <div><h4>کانال ایتا</h4><p style="margin:0 0 10px">برای زمان جلسات، اردوها و تکمیل مراحل اعتکاف عضو کانال شو.</p><a class="btn gold small" href="https://eitaa.com/nojavan_khadem" target="_blank" rel="noopener">eitaa.com/nojavan_khadem</a></div>
+  </div>
+  <div class="copy">نوجوان خادم</div>
+</div></footer>
+</div><!-- /page -->
+
+<div id="lb" role="dialog" aria-label="نمایش تصویر"><img alt=""><p></p></div>
+
+<!-- ================= RESULT MODAL ================= -->
+<style>
+#res{position:fixed;inset:0;z-index:85;background:rgba(4,8,22,.85);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;overflow:auto}
+#res.on{display:flex}
+#res .box{width:100%;max-width:460px;border:1px solid var(--line);background:linear-gradient(160deg,#14224f,#0a1230);border-radius:26px;padding:28px;text-align:center;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+#res .box>svg{width:84px;height:84px}
+#res h3{font-size:30px;margin:8px 0 4px;color:var(--turq)}
+#res p{margin:0 0 12px;color:#cdd4ee;font-size:15px}
+.code{display:flex;align-items:center;justify-content:center;gap:10px;border:1px dashed var(--gold);border-radius:16px;padding:10px 14px;margin:12px 0;direction:ltr}
+.code b{font:700 24px ui-monospace,Menlo,Consolas,monospace;color:var(--gold);letter-spacing:.08em}
+.msgbox{white-space:pre-wrap;text-align:right;background:rgba(8,14,38,.7);border:1px dashed var(--line);border-radius:14px;padding:14px;font-size:14px;margin:12px 0;user-select:all}
+.draw{stroke-dasharray:80;stroke-dashoffset:80;animation:draw .8s .15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<div id="res" role="dialog" aria-modal="true" aria-label="نتیجه ثبت‌نام"><div class="box" id="resBox"></div></div>
+
+<!-- ================= GLITCH + SECRET GATE ================= -->
+<style>
+.glitching #page{animation:gl .9s steps(2,end)}
+@keyframes gl{
+ 0%{transform:translate(0);filter:none}
+ 10%{transform:translate(-6px,2px) skewX(3deg);filter:drop-shadow(5px 0 #ff2bd6) drop-shadow(-5px 0 #2bffe9)}
+ 25%{transform:translate(8px,-3px);clip-path:inset(12% 0 55% 0)}
+ 40%{transform:translate(-10px,4px) skewX(-4deg);clip-path:inset(60% 0 8% 0);filter:hue-rotate(90deg)}
+ 55%{transform:translate(5px,0);clip-path:none;filter:drop-shadow(-7px 0 #ff2bd6) drop-shadow(7px 0 #2bffe9) invert(.1)}
+ 75%{transform:translate(-4px,-2px) skewX(2deg);filter:hue-rotate(-60deg) contrast(1.4)}
+ 100%{transform:none;filter:none;clip-path:none}}
+#scan{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:0;background:repeating-linear-gradient(0deg,rgba(63,216,195,.16) 0 2px,transparent 2px 5px)}
+.glitching #scan{animation:scan .9s steps(3,end)}
+@keyframes scan{0%,100%{opacity:0}30%,70%{opacity:1}}
+#gate{position:fixed;inset:0;z-index:95;background:rgba(4,8,22,.9);display:none;align-items:center;justify-content:center;padding:20px}
+#gate.on{display:flex}
+#gate .box{width:100%;max-width:380px;border:1px solid var(--turq);border-radius:22px;padding:26px;background:#0a1230;box-shadow:0 0 60px rgba(63,216,195,.25)}
+#gate h3{font-size:26px;color:var(--turq)}
+#gate .in{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style>
+<div id="scan"></div>
+<div id="gate" role="dialog" aria-modal="true" aria-label="ورود مدیر">
+  <div class="box" id="gateBox">
+    <h3>منطقه مدیریت</h3>
+    <p style="color:var(--mute);font-size:14px;margin:4px 0 12px">کد مخفی را وارد کن.</p>
+    <label class="f" for="gateCode" style="margin-top:0">کد</label>
+    <input class="in" id="gateCode" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="err" id="gateErr"></div>
+    <div class="nav2"><button class="btn ghost small" type="button" id="gateCancel">بستن</button><button class="btn turq small" type="button" id="gateOk">ورود</button></div>
+  </div>
+</div>
+
+<!-- ================= ADMIN ================= -->
+<style>
+#admin{position:fixed;inset:0;z-index:70;background:var(--night);overflow:auto;display:none}
+#admin.on{display:block}
+#admin .bar{position:sticky;top:0;z-index:2;background:rgba(10,18,48,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+#admin .bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:62px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--glass);color:var(--paper);border-radius:999px;padding:6px 18px;font:600 15px var(--body);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--turq);color:#032a25;border-color:var(--turq)}
+.apanel{padding:24px 0 80px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.stat{border:1px solid var(--line);background:var(--glass);border-radius:16px;padding:10px 20px;min-width:110px}
+.stat b{display:block;font:400 30px var(--display);color:var(--gold)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.tools .in{max-width:260px;padding:8px 12px}
+.rlist{display:grid;gap:10px}
+.rc{border:1px solid var(--line);background:var(--glass);border-radius:16px;padding:14px 18px;display:grid;grid-template-columns:1fr auto;gap:10px 16px}
+@media(max-width:620px){.rc{grid-template-columns:1fr}}
+.rc h4{margin:0;font-size:19px}
+.rc .meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:14px;color:#c3cbe6;margin-top:4px}
+.rc .meta span[dir=ltr]{direction:ltr;unicode-bidi:embed}
+.rc .acts2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{border-radius:999px;padding:1px 12px;font-size:12px;border:1px solid}
+.pill.new{color:var(--gold);border-color:rgba(244,201,93,.5)}
+.pill.approved{color:var(--ok);border-color:rgba(94,224,164,.5)}
+.pill.rejected{color:var(--bad);border-color:rgba(255,131,148,.5)}
+.pill.code{color:var(--turq);border-color:rgba(63,216,195,.5);font-family:ui-monospace,Consolas,monospace;direction:ltr}
+select.in{padding:6px 10px;width:auto}
+.upl{border:2px dashed rgba(63,216,195,.55);border-radius:20px;padding:30px;text-align:center;cursor:pointer;background:rgba(63,216,195,.05);transition:.2s}
+.upl.over{background:rgba(63,216,195,.16)}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:18px}
+.ag{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--deep)}
+.ag img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ag .b{padding:8px;display:grid;gap:6px}
+.ag .in{padding:5px 9px;font-size:13px}
+.amsg{font-size:14px;margin-top:10px;min-height:22px}
+.empty{color:var(--mute);border:1px dashed var(--line);border-radius:16px;padding:26px;text-align:center}
+.csvbox{width:100%;min-height:110px;margin-top:10px;direction:ltr;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+</style>
+<div id="admin" role="dialog" aria-label="پنل مدیریت">
+  <div class="bar"><div class="wrap">
+    <strong style="font:400 24px var(--display);color:var(--turq)">پنل مدیریت</strong>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="khadem" aria-selected="true">خادمین</button>
+      <button class="tab" role="tab" data-tab="etikaf" aria-selected="false">اعتکاف</button>
+      <button class="tab" role="tab" data-tab="gal" aria-selected="false">گالری</button>
+      <button class="tab" role="tab" data-tab="set" aria-selected="false">تنظیمات</button>
+    </div>
+    <button class="btn ghost small" id="adminClose" type="button">خروج</button>
+  </div></div>
+  <div class="wrap apanel">
+    <div id="noAccess" class="note-box warn hidden">این حساب دسترسی مدیر ندارد. با حساب مالک سایت (یا ویرایشگر) وارد شو. بدون این دسترسی نمی‌توانی ثبت‌نام‌ها را ببینی یا عکس بارگذاری کنی.</div>
+
+    <div data-pane="list">
+      <div class="stats" id="stats"></div>
+      <div class="tools">
+        <input class="in" id="rSearch" placeholder="جستجوی نام، شماره یا کد" aria-label="جستجو">
+        <select class="in" id="rFilter" aria-label="فیلتر وضعیت"><option value="">همه وضعیت‌ها</option><option value="new">جدید</option><option value="approved">تأیید شده</option><option value="rejected">رد شده</option></select>
+        <button class="btn turq small" id="csvBtn" type="button">کپی خروجی اکسل (CSV)</button>
+      </div>
+      <textarea class="in csvbox hidden" id="csvBox" readonly aria-label="خروجی CSV"></textarea>
+      <div class="rlist" id="rlist"></div>
+      <div class="empty hidden" id="rEmpty">هنوز ثبت‌نامی ثبت نشده است.</div>
+    </div>
+
+    <div data-pane="gal" class="hidden">
+      <div class="upl" id="upl" tabindex="0" role="button" aria-label="انتخاب عکس برای بارگذاری">
+        <div style="font:400 26px var(--display)">عکس‌ها را اینجا بینداز</div>
+        <div style="color:var(--mute);font-size:14px">یا کلیک کن. JPG، PNG یا WEBP. عکس‌های بزرگ خودکار کوچک می‌شوند.</div>
+        <input type="file" id="fileIn" accept="image/*" multiple class="hidden">
+      </div>
+      <label class="f" for="capIn">توضیح عکس‌های بعدی <small>(اختیاری)</small></label>
+      <input class="in" id="capIn" maxlength="120">
+      <div class="amsg" id="upMsg" role="status"></div>
+      <div class="agrid" id="agrid"></div>
+    </div>
+
+    <div data-pane="set" class="hidden" style="max-width:560px">
+      <label class="consent" style="margin-top:0"><input type="checkbox" id="cfgOpen" checked><span>ثبت‌نام خادمی باز باشد</span></label>
+      <label class="consent"><input type="checkbox" id="cfgEtkOpen" checked><span>پیش‌ثبت‌نام اعتکاف باز باشد</span></label>
+      <label class="f" for="cfgDate">تاریخ آغاز ثبت‌نام رسمی اعتکاف (برای شمارش معکوس)</label>
+      <input class="in" id="cfgDate" type="date" dir="ltr">
+      <label class="f" for="cfgNotice">اطلاعیه بالای سایت <small>(خالی = بدون اطلاعیه)</small></label>
+      <input class="in" id="cfgNotice" maxlength="160">
+      <p style="margin-top:16px"><button class="btn gold" id="cfgSave" type="button">ذخیره</button></p>
+      <div class="amsg" id="cfgMsg" role="status"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var FA='۰۱۲۳۴۵۶۷۸۹';
+function fa(n){return String(n).replace(/\d/g,function(d){return FA[d]})}
+function en(s){return String(s==null?'':s).replace(/[۰-۹]/g,function(d){return FA.indexOf(d)}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)})}
+function el(tag,props){var e=document.createElement(tag);if(props)for(var k in props){if(k==='text')e.textContent=props[k];else if(k==='cls')e.className=props[k];else e.setAttribute(k,props[k])}for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c!=null)e.append(c)}return e}
+function svg(html,cls){var s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 40 40');s.setAttribute('fill','none');s.setAttribute('stroke-width','2');s.setAttribute('stroke-linecap','round');s.setAttribute('stroke-linejoin','round');s.setAttribute('aria-hidden','true');if(cls)s.setAttribute('class',cls);s.innerHTML=html;return s}
+
+/* ---------- capabilities ---------- */
+var DB=null,USER=null,ASSETS=null,MYID=null,CAN_ADMIN=false;
+var cfg={open:true,etkOpen:true,notice:'',date:'2026-12-22'};
+function getCap(n){try{return Promise.resolve(window.claude&&window.claude.use?window.claude.use(n):null).catch(function(){return null})}catch(e){return Promise.resolve(null)}}
+
+/* ---------- data ---------- */
+var COMMITTEES=[
+ {name:'رسانه و فضای مجازی',color:'#3fd8c3',desc:'عکاسی، فیلم‌برداری، تدوین کلیپ، طراحی پوستر و مدیریت کانال ایتا.',icon:'<rect x="5" y="12" width="30" height="20" rx="4"/><circle cx="20" cy="22" r="6"/><path d="M14 12l2-4h8l2 4"/>'},
+ {name:'انتظامات و استقبال',color:'#f4c95d',desc:'نظم‌بخشی به مراسمات، استقبال صمیمی از مهمانان و مدیریت فضا.',icon:'<path d="M20 5l12 4v9c0 8-5 13-12 17C13 31 8 26 8 18V9z"/><path d="M14 20l4 4 8-9"/>'},
+ {name:'تدارکات و پذیرایی',color:'#c9b6ff',desc:'آماده‌سازی چایخانه حضرت، بسته‌بندی نذورات و پشتیبانی اردوها.',icon:'<path d="M8 15h20v8a8 8 0 01-8 8h-4a8 8 0 01-8-8z"/><path d="M28 17h3a3 3 0 010 7h-3"/><path d="M14 6c0 3 3 3 3 6M20 6c0 3 3 3 3 6"/>'},
+ {name:'فرهنگی و اجرایی',color:'#5ee0a4',desc:'اجرای مسابقات، فضاسازی محیطی، دکور هیئت و برنامه‌ریزی حلقه‌ها.',icon:'<path d="M6 10h12a4 4 0 014 4v18a3 3 0 00-3-3H6z"/><path d="M34 10H22v22a3 3 0 013-3h9z"/>'},
+ {name:'گروه‌های جهادی',color:'#ff9f7a',desc:'پویش‌های مهربانی و کمک‌رسانی به مناطق کم‌برخوردار.',icon:'<path d="M20 33S7 25 7 15a6.5 6.5 0 0113-1.5A6.5 6.5 0 0133 15c0 10-13 18-13 18z"/>'}
+];
+var ACTS=[
+ {cat:'heyat',badge:'هیئت نوجوانان',title:'محفل هفتگی هیئت نوجوان خادم',text:'مراسمات مذهبی با اجرای نوجوانان؛ از قرائت قرآن و مداحی تا انتظامات و چایخانه صلواتی.',c1:'#1a2d6e',c2:'#16705a',ic:'#f4c95d',icon:COMMITTEES[3].icon},
+ {cat:'jahadi',badge:'پویش جهادی',title:'پویش مهربانی و بسته‌های معیشتی',text:'جمع‌آوری نذورات، بسته‌بندی ارزاق و توزیع در مناطق کم‌برخوردار توسط گروه جهادی نوجوانان.',c1:'#7a3b12',c2:'#c9701a',ic:'#fff3d6',icon:COMMITTEES[4].icon},
+ {cat:'camp',badge:'اردو و معرفت',title:'اردوها و حلقه‌های معرفت',text:'نشاط نوجوانانه، مسابقات ورزشی و کوهنوردی کنار حلقه‌های صمیمی گفتگو و مهارت‌آموزی.',c1:'#0e4d56',c2:'#1f8a70',ic:'#f4c95d',icon:'<path d="M5 33L20 7l15 26z"/><path d="M13 33l7-12 7 12"/>'}
+];
+var FILTERS=[['all','همه برنامه‌ها'],['heyat','هیئت و مراسمات'],['jahadi','اردوهای جهادی'],['camp','اردو و حلقه‌های معرفت']];
+var pickedAge=0,pickedCom='';
+
+/* ---------- ribbon ---------- */
+(function(){var w=['خدمت','رفاقت','یادگیری','جهاد','اعتکاف','مسئولیت','نشاط','بندگی'];var h='';for(var i=0;i<2;i++)w.forEach(function(x){h+='<span>'+x+'</span>'});var r=$('#rib');r.innerHTML=h+h}());
+
+/* ---------- hero star lattice ---------- */
+(function(){
+ var cv=$('#stars'),ctx=cv.getContext('2d'),W=0,H=0,dpr=1,mx=-999,my=-999,t0=0,run=false;
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var S=76;
+ function size(){var r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+ function star(cx,cy,r,a,col,w){ctx.strokeStyle=col;ctx.lineWidth=w;ctx.beginPath();
+  for(var k=0;k<2;k++){var rot=k*Math.PI/4;for(var i=0;i<=4;i++){var ang=rot+i*Math.PI/2+Math.PI/4;var x=cx+Math.cos(ang)*r,y=cy+Math.sin(ang)*r;if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}}
+  ctx.globalAlpha=a;ctx.stroke()}
+ function frame(ts){
+  ctx.clearRect(0,0,W,H);var t=(ts-t0)/1000;
+  for(var y=S/2;y<H+S;y+=S){for(var x=S/2;x<W+S;x+=S){
+   var dx=x-mx,dy=y-my,d=Math.sqrt(dx*dx+dy*dy);var near=Math.max(0,1-d/260);
+   var wave=(Math.sin(t*.8+x*.012+y*.009)+1)/2;
+   star(x,y,S*.36+near*S*.1,.08+.1*wave+.7*near,near>.15?'#f4c95d':'#3fd8c3',1+near*1.4);
+   if(near>.35){ctx.globalAlpha=near*.5;ctx.fillStyle='#3fd8c3';ctx.beginPath();ctx.arc(x,y,2.2,0,6.3);ctx.fill()}
+  }}
+  ctx.globalAlpha=1;if(run&&!reduce)requestAnimationFrame(frame)}
+ function start(){if(run)return;run=true;t0=performance.now();requestAnimationFrame(frame)}
+ size();window.addEventListener('resize',function(){size();if(reduce||!run)frame(performance.now())});
+ var hero=$('#top');
+ hero.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;if(reduce)frame(performance.now())});
+ hero.addEventListener('pointerleave',function(){mx=my=-999});
+ if(reduce){frame(performance.now())}
+ else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[0].isIntersecting?start():(run=false)},{threshold:0}).observe(hero)}
+ else start();
+})();
+
+/* ---------- countdown ---------- */
+function targetMs(){var d=cfg.date||'2026-12-22';var t=new Date(d+'T08:00:00+03:30').getTime();return isNaN(t)?new Date('2026-12-22T08:00:00+03:30').getTime():t}
+function tick(){
+ var dist=targetMs()-Date.now(),over=dist<=0;if(over)dist=0;
+ var v={d:Math.floor(dist/864e5),h:Math.floor(dist%864e5/36e5),m:Math.floor(dist%36e5/6e4),s:Math.floor(dist%6e4/1e3)};
+ $$('[data-cd]').forEach(function(box){['d','h','m','s'].forEach(function(u){var e=$('[data-u="'+u+'"]',box);var t=fa(String(v[u]).padStart(2,'0'));if(e.textContent!==t)e.textContent=t})});
+ $$('[data-cdnote]').forEach(function(n){n.textContent=over?'ثبت‌نام رسمی آغاز شده است. جزئیات در کانال ایتا.':'ثبت‌نام رسمی از '+new Date(targetMs()).toLocaleDateString('fa-IR',{day:'numeric',month:'long'})+' شروع می‌شود.'});
+}
+tick();setInterval(tick,1000);
+
+/* ---------- committees (bento) ---------- */
+(function(){
+ var b=$('#bento'),cp=$('#comPick');
+ COMMITTEES.forEach(function(c){
+  var card=el('button',{cls:'cm spot',type:'button'});
+  var ic=svg(c.icon);ic.setAttribute('stroke',c.color);
+  card.append(ic,el('h3',{text:c.name}),el('p',{text:c.desc}),el('span',{cls:'go',text:'انتخاب و ثبت‌نام ←'}));
+  card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect();card.style.setProperty('--x',(e.clientX-r.left)+'px');card.style.setProperty('--y',(e.clientY-r.top)+'px')});
+  card.addEventListener('click',function(){setCom(c.name);setStep(1);document.getElementById('register').scrollIntoView({behavior:'smooth'})});
+  b.append(card);
+  var chip=el('button',{type:'button','aria-pressed':'false','data-com':c.name,text:c.name});
+  chip.addEventListener('click',function(){setCom(c.name)});cp.append(chip);
+ });
+ var ap=$('#agePick');
+ for(var a=10;a<=15;a++){(function(a){var p=el('button',{type:'button','aria-pressed':'false','data-age':a,text:fa(a)});p.addEventListener('click',function(){pickedAge=a;$$('#agePick button').forEach(function(x){x.setAttribute('aria-pressed',String(+x.getAttribute('data-age')===a))});$('#eAge').textContent=''});ap.append(p)})(a)}
+})();
+function setCom(n){pickedCom=n;$$('#comPick button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-com')===n))});$('#eCom').textContent=''}
+
+/* ---------- activities ---------- */
+(function(){
+ var fb=$('#fbar'),grid=$('#acts');
+ function draw(f){grid.textContent='';ACTS.filter(function(a){return f==='all'||a.cat===f}).forEach(function(a){
+  var art=el('div',{cls:'art',style:'background:linear-gradient(135deg,'+a.c1+','+a.c2+')'});
+  var bg=svg('<g stroke="#fff" stroke-width="1"><rect x="4" y="4" width="14" height="14"/><rect x="4" y="4" width="14" height="14" transform="rotate(45 11 11)"/><rect x="22" y="22" width="14" height="14"/><rect x="22" y="22" width="14" height="14" transform="rotate(45 29 29)"/></g>','bg');bg.setAttribute('preserveAspectRatio','xMidYMid slice');
+  var ic=svg(a.icon,'ic');ic.setAttribute('stroke',a.ic);ic.setAttribute('stroke-width','1.7');
+  art.append(bg,ic,el('span',{cls:'badge',text:a.badge}));
+  var body=el('div',{cls:'body'},el('h3',{text:a.title}),el('p',{text:a.text}),el('a',{href:'https://eitaa.com/nojavan_khadem',target:'_blank',rel:'noopener',text:'گزارش در ایتا ←'}));
+  grid.append(el('article',{cls:'ac'},art,body));
+ })}
+ FILTERS.forEach(function(f,i){var b=el('button',{cls:'fbtn',type:'button','aria-pressed':String(i===0),text:f[1]});b.addEventListener('click',function(){$$('.fbtn').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');draw(f[0])});fb.append(b)});
+ draw('all');
+})();
+
+/* ---------- gallery ---------- */
+var galleryItems=[];
+function renderGallery(){
+ var m=$('#masonry');m.textContent='';
+ if(!galleryItems.length){
+  [['',''],['tall',''],['',''],['tall',''],['','']].forEach(function(p,i){
+   var f=el('figure',{cls:'shot',style:'cursor:default'});
+   var ph=el('div',{cls:'ph '+p[0]});ph.append(svg('<rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)" stroke="#f4c95d"/>'));ph.firstChild.setAttribute('stroke','#3fd8c3');
+   f.append(ph,el('span',{cls:'demo',text:'نمونه'}));
+   if(i===0)f.append(el('figcaption',{text:'تصاویر برنامه‌ها اینجا نمایش داده می‌شود.'}));
+   m.append(f);
+  });return;
+ }
+ galleryItems.forEach(function(g){
+  var f=el('figure',{cls:'shot'});
+  var im=el('img',{src:'/_blob/'+encodeURIComponent(g.assetId),alt:g.caption||'تصویر برنامه',loading:'lazy'});
+  f.append(im);if(g.caption)f.append(el('figcaption',{text:g.caption}));
+  f.addEventListener('click',function(){var lb=$('#lb');$('img',lb).src=im.src;$('p',lb).textContent=g.caption||'';lb.classList.add('on')});
+  m.append(f);
+ });
+}
+$('#lb').addEventListener('click',function(){this.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){$('#lb').classList.remove('on');$('#gate').classList.remove('on');$('#res').classList.remove('on')}});
+
+/* ---------- FAQ ---------- */
+(function(){
+ var Q=[['چه کسانی می‌توانند خادم شوند؟','نوجوانان ۱۰ تا ۱۵ ساله. سن و کمیته مورد علاقه در فرم ثبت‌نام انتخاب می‌شود.'],
+ ['رضایت ولی لازم است؟','بله. پدر یا مادر باید از ثبت‌نام آگاه باشد و در مرحله آخر رضایتش را تأیید کند. شماره موبایل ولی هم برای هماهنگی لازم است.'],
+ ['کد رهگیری برای چیست؟','بعد از ثبت‌نام یک کد می‌گیری. برای پیگیری، آن را در ایتا برای ادمین کانال بفرست.'],
+ ['اطلاعات من چه کسانی را می‌بینند؟','فقط مدیران سایت. اطلاعات ثبت‌نام در گالری یا جای عمومی نمایش داده نمی‌شود.'],
+ ['اگر ثبت‌نام آنلاین ذخیره نشد چه کنم؟','متن آماده ثبت‌نام و کد رهگیری روی صفحه می‌آید. آن را کپی کن و برای ادمین کانال در ایتا بفرست.']];
+ var L=$('#faqList');
+ Q.forEach(function(q,i){
+  var wrap=el('div',{cls:'qa'});
+  var b=el('button',{type:'button','aria-expanded':'false','aria-controls':'ans'+i},el('span',{text:q[0]}),el('span',{cls:'pm',text:'+','aria-hidden':'true'}));
+  var ans=el('div',{cls:'ans',id:'ans'+i},el('div',null,el('p',{text:q[1]})));
+  b.addEventListener('click',function(){var o=wrap.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});
+  wrap.append(b,ans);L.append(wrap);
+ });
+})();
+
+/* ---------- shared helpers ---------- */
+function setErr(id,msg,inp){$('#'+id).textContent=msg||'';if(inp)$('#'+inp).classList.toggle('bad',!!msg)}
+function val(id){return $('#'+id).value.replace(/\s+/g,' ').trim()}
+function code(p){var a='23456789ABCDEFGHJKMNPQRSTUVWXYZ',s='';for(var i=0;i<4;i++)s+=a[Math.floor(Math.random()*a.length)];return p+'-'+s}
+async function saveItem(col,rec,same){
+ if(!DB||!MYID)throw new Error('nodb');
+ var ref=DB.doc(col+'/'+MYID),id='r'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ var snap=await ref.get();
+ if(snap.exists){
+  var items=(snap.data()||{}).items||{};
+  for(var k in items){if(items[k]&&same(items[k],rec)){var e=new Error('dup');e.dup=true;throw e}}
+  var p={items:{}};p.items[id]=rec;await ref.update(p);
+ }else{var d={items:{}};d.items[id]=rec;await ref.set(d)}
+}
+function showResult(o){
+ var box=$('#resBox');box.textContent='';
+ var ck=svg('<circle cx="20" cy="20" r="17" opacity=".35"/><path class="draw" d="M12 21l6 6 11-12"/>');ck.setAttribute('stroke','#3fd8c3');ck.setAttribute('stroke-width','2.4');
+ box.append(ck,el('h3',{text:o.saved?o.title:'یک قدم مانده'}));
+ box.append(el('p',{text:o.saved?o.desc:'ثبت مستقیم از این صفحه برای حساب تو فعال نیست. متن زیر را کپی کن و در ایتا برای ادمین کانال بفرست.'}));
+ var codeBox=el('div',{cls:'code'},el('b',{text:o.code}));
+ var cpc=el('button',{cls:'btn ghost small',type:'button',text:'کپی کد'});
+ cpc.addEventListener('click',function(){try{navigator.clipboard.writeText(o.code).then(function(){cpc.textContent='کپی شد'},function(){cpc.textContent='دستی کپی کن'})}catch(e){cpc.textContent='دستی کپی کن'}});
+ codeBox.append(cpc);box.append(codeBox);
+ if(!o.saved){
+  box.append(el('div',{cls:'msgbox',text:o.text}));
+  var cp=el('button',{cls:'btn turq',type:'button',text:'کپی متن ثبت‌نام',style:'width:100%;margin-bottom:8px'});
+  cp.addEventListener('click',function(){try{navigator.clipboard.writeText(o.text).then(function(){cp.textContent='کپی شد'},function(){cp.textContent='متن را با انگشت انتخاب و کپی کن'})}catch(e){cp.textContent='متن را با انگشت انتخاب و کپی کن'}});
+  box.append(cp);
+ }
+ box.append(el('a',{cls:'btn gold',href:'https://eitaa.com/nojavan_khadem',target:'_blank',rel:'noopener',text:o.saved?'ارسال کد در کانال ایتا':'باز کردن کانال ایتا',style:'width:100%;margin-bottom:8px'}));
+ var cl=el('button',{cls:'btn ghost',type:'button',text:'بستن',style:'width:100%'});cl.addEventListener('click',function(){$('#res').classList.remove('on')});box.append(cl);
+ $('#res').classList.add('on');
+}
+['fPPhone','fCPhone','ePhone'].forEach(function(id){$('#'+id).addEventListener('input',function(){this.value=en(this.value).replace(/[^\d]/g,'')})});
+
+/* ---------- khadem wizard ---------- */
+var step=1;
+function setStep(n){
+ step=n;
+ $$('[data-step]').forEach(function(d){d.classList.toggle('hidden',+d.getAttribute('data-step')!==n)});
+ $$('#prog i').forEach(function(i,k){i.classList.toggle('on',k<n)});
+ $('#bPrev').disabled=(n===1);$('#bNext').textContent=n===3?'ارسال ثبت‌نام':'بعدی';
+ if(n===3)buildReview();
+}
+function validate(n){
+ var ok=true;
+ if(n===1){
+  if(val('fFirst').length<2){setErr('eFirst','نام را وارد کن.','fFirst');ok=false}else setErr('eFirst','','fFirst');
+  if(val('fLast').length<2){setErr('eLast','نام خانوادگی را وارد کن.','fLast');ok=false}else setErr('eLast','','fLast');
+  if(!pickedAge){setErr('eAge','سن را انتخاب کن.');ok=false}else setErr('eAge','');
+  if(!pickedCom){setErr('eCom','یک کمیته انتخاب کن.');ok=false}else setErr('eCom','');
+ }
+ if(n===2){
+  var pp=en(val('fPPhone')),cp=en(val('fCPhone'));
+  if(val('fParent').length<3){setErr('eParent','نام پدر یا مادر را وارد کن.','fParent');ok=false}else setErr('eParent','','fParent');
+  if(!/^09\d{9}$/.test(pp)){setErr('ePPhone','شماره را مثل 09123456789 بنویس.','fPPhone');ok=false}else setErr('ePPhone','','fPPhone');
+  if(cp&&!/^09\d{9}$/.test(cp)){setErr('eCPhone','شماره درست نیست.','fCPhone');ok=false}else setErr('eCPhone','','fCPhone');
+ }
+ if(n===3){if(!$('#fConsent').checked){setErr('eConsent','برای ارسال، رضایت ولی را تأیید کن.');ok=false}else setErr('eConsent','')}
+ return ok;
+}
+function record(){return {first:val('fFirst'),last:val('fLast'),age:pickedAge,committee:pickedCom,city:val('fCity'),parent:val('fParent'),parentPhone:en(val('fPPhone')),childPhone:en(val('fCPhone')),eitaa:val('fEitaa'),note:val('fNote'),status:'new',createdAt:Date.now()}}
+function buildReview(){
+ var r=record(),box=$('#review');box.textContent='';
+ [['نوجوان',r.first+' '+r.last],['سن',fa(r.age)+' سال'],['کمیته',r.committee],['شهر',r.city||'—'],['ولی',r.parent],['موبایل ولی',fa(r.parentPhone)]].forEach(function(x){box.append(el('div',null,el('span',{text:x[0]}),el('span',{text:x[1]})))});
+}
+function khademText(r,c){return ['ثبت‌نام خادمی نوجوان','کد رهگیری: '+c,'نام: '+r.first+' '+r.last,'سن: '+fa(r.age)+' سال','کمیته: '+r.committee,'شهر: '+(r.city||'—'),'نام ولی: '+r.parent,'موبایل ولی: '+fa(r.parentPhone),'موبایل نوجوان: '+(r.childPhone?fa(r.childPhone):'—'),'آیدی ایتا: '+(r.eitaa||'—'),'توضیحات: '+(r.note||'—'),'رضایت ولی: تأیید شد'].join('\n')}
+var sending=false;
+$('#regForm').addEventListener('submit',async function(e){
+ e.preventDefault();if(sending)return;
+ if(!validate(step))return;
+ if(step<3){setStep(step+1);return}
+ if($('#fWebsite').value)return;
+ if(!cfg.open)return;
+ sending=true;var btn=$('#bNext');btn.disabled=true;btn.textContent='در حال ارسال...';
+ var r=record(),c=code('KHD');r.code=c;
+ var fin=function(saved){
+  showResult({saved:saved,code:c,title:'خوش آمدی نوجوان خادم!',desc:r.first+' عزیز، درخواست خادمی تو در کمیته «'+r.committee+'» ثبت شد. برای دریافت کارت خادمی، این کد را به ادمین کانال در ایتا بفرست.',text:khademText(r,c)});
+  $$('#regForm .in').forEach(function(i){i.value=''});$('#fConsent').checked=false;
+  pickedAge=0;pickedCom='';$$('#agePick button,#comPick button').forEach(function(b){b.setAttribute('aria-pressed','false')});setStep(1);
+ };
+ try{await saveItem('registrations',r,function(o,n){return o.first===n.first&&o.last===n.last&&o.parentPhone===n.parentPhone});fin(true)}
+ catch(err){if(err&&err.dup){setErr('eConsent','این ثبت‌نام قبلاً انجام شده است.')}else fin(false)}
+ sending=false;btn.disabled=false;btn.textContent=step===3?'ارسال ثبت‌نام':'بعدی';
+});
+$('#bPrev').addEventListener('click',function(){if(step>1)setStep(step-1)});
+
+/* ---------- etikaf form ---------- */
+$('#etkForm').addEventListener('submit',async function(e){
+ e.preventDefault();if(sending)return;
+ var ok=true,ph=en(val('ePhone'));
+ if(val('eName').length<3){setErr('eeName','نام و نام خانوادگی را وارد کن.','eName');ok=false}else setErr('eeName','','eName');
+ if(!$('#eGrade').value){setErr('eeGrade','پایه را انتخاب کن.','eGrade');ok=false}else setErr('eeGrade','','eGrade');
+ if(!/^09\d{9}$/.test(ph)){setErr('eePhone','شماره را مثل 09123456789 بنویس.','ePhone');ok=false}else setErr('eePhone','','ePhone');
+ if(!$('#eConsent').checked){setErr('eeConsent','آگاهی ولی را تأیید کن.');ok=false}else setErr('eeConsent','');
+ if(!ok)return;
+ if(!cfg.etkOpen){setErr('eeConsent','پیش‌ثبت‌نام اعتکاف فعلاً بسته است.');return}
+ sending=true;var btn=$('#eSend');btn.disabled=true;btn.textContent='در حال ارسال...';
+ var role=$('input[name=eRole]:checked').value,c=code('ETK');
+ var r={name:val('eName'),grade:$('#eGrade').value,phone:ph,role:role,code:c,status:'new',createdAt:Date.now()};
+ var txt=['پیش‌ثبت‌نام اعتکاف دی‌ماه','کد رهگیری: '+c,'نام: '+r.name,'پایه: '+r.grade,'موبایل: '+fa(ph),'نحوه حضور: '+role,'آگاهی ولی: تأیید شد'].join('\n');
+ var fin=function(saved){showResult({saved:saved,code:c,title:'پیش‌ثبت‌نام اعتکاف انجام شد',desc:r.name+' عزیز، اطلاعاتت ثبت شد. برای تکمیل نهایی در دی‌ماه، این کد را به ادمین کانال در ایتا بفرست.',text:txt});$('#etkForm').reset()};
+ try{await saveItem('etikaf',r,function(o,n){return o.name===n.name&&o.phone===n.phone});fin(true)}
+ catch(err){if(err&&err.dup){setErr('eeConsent','این پیش‌ثبت‌نام قبلاً انجام شده است.')}else fin(false)}
+ sending=false;btn.disabled=false;btn.textContent='ثبت پیش‌ثبت‌نام اعتکاف';
+});
+
+function applyCfg(){
+ var n=$('#notice');if(cfg.notice){n.textContent=cfg.notice;n.classList.remove('hidden')}else n.classList.add('hidden');
+ $('#regForm').classList.toggle('hidden',!cfg.open);$('#prog').classList.toggle('hidden',!cfg.open);$('#regClosed').classList.toggle('hidden',!!cfg.open);
+ tick();
+}
+
+/* ---------- hidden entrance: tap the logo 7 times ---------- */
+var HASH='0d8a8c3e18dce6953561a16a0403295e9b62a88c53845104f6c2204d932f8d9a';
+var taps=[],fails=0,lockUntil=0;
+$('#logo').addEventListener('click',function(){
+ var now=Date.now();taps=taps.filter(function(t){return now-t<4500});taps.push(now);
+ if(taps.length>=7){taps=[];glitch()}
+});
+function glitch(){
+ document.body.classList.add('glitching');
+ setTimeout(function(){document.body.classList.remove('glitching');$('#gate').classList.add('on');setTimeout(function(){$('#gateCode').focus()},50)},950);
+}
+async function sha(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.prototype.map.call(new Uint8Array(b),function(x){return x.toString(16).padStart(2,'0')}).join('')}
+async function tryGate(){
+ var now=Date.now();
+ if(now<lockUntil){$('#gateErr').textContent='چند لحظه صبر کن و دوباره امتحان کن.';return}
+ var cd=$('#gateCode').value.trim().toLowerCase(),ok=false;
+ try{ok=(await sha(cd))===HASH}catch(e){ok=false}
+ if(ok){fails=0;$('#gateCode').value='';$('#gateErr').textContent='';$('#gate').classList.remove('on');openAdmin()}
+ else{fails++;$('#gateErr').textContent='کد درست نیست.';var b=$('#gateBox');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');if(fails>=5){lockUntil=Date.now()+60000;fails=0}}
+}
+$('#gateOk').addEventListener('click',tryGate);
+$('#gateCode').addEventListener('keydown',function(e){if(e.key==='Enter')tryGate()});
+$('#gateCancel').addEventListener('click',function(){$('#gate').classList.remove('on')});
+
+/* ---------- admin ---------- */
+var DATA={khadem:[],etikaf:[]},unsub={},adminOpen=false,curTab='khadem';
+function subscribeCol(col,key){
+ if(unsub[key]||!DB)return;
+ try{unsub[key]=DB.collection(col).onSnapshot(function(s){
+  var out=[];s.docs.forEach(function(d){var it=(d.data()||{}).items||{};for(var k in it){var o=it[k];if(o&&typeof o==='object')out.push({col:col,uid:d.id,rid:k,r:o})}});
+  out.sort(function(a,b){return (b.r.createdAt||0)-(a.r.createdAt||0)});DATA[key]=out;if(adminOpen)renderList();
+ },function(){})}catch(e){}
+}
+async function openAdmin(){
+ $('#admin').classList.add('on');document.body.style.overflow='hidden';adminOpen=true;
+ try{CAN_ADMIN=!!(USER&&await USER.canEdit())}catch(e){CAN_ADMIN=false}
+ $('#noAccess').classList.toggle('hidden',CAN_ADMIN);
+ if(CAN_ADMIN&&DB){subscribeCol('registrations','khadem');subscribeCol('etikaf','etikaf')}
+ renderList();renderAdminGallery();fillCfg();
+}
+function fillCfg(){$('#cfgOpen').checked=!!cfg.open;$('#cfgEtkOpen').checked=!!cfg.etkOpen;$('#cfgNotice').value=cfg.notice||'';$('#cfgDate').value=cfg.date||''}
+$('#adminClose').addEventListener('click',function(){$('#admin').classList.remove('on');document.body.style.overflow='';adminOpen=false});
+$$('.tab').forEach(function(t){t.addEventListener('click',function(){
+ $$('.tab').forEach(function(x){x.setAttribute('aria-selected',String(x===t))});
+ var k=t.getAttribute('data-tab');
+ if(k==='khadem'||k==='etikaf'){curTab=k;$('#csvBox').classList.add('hidden');renderList()}
+ $('[data-pane="list"]').classList.toggle('hidden',!(k==='khadem'||k==='etikaf'));
+ $('[data-pane="gal"]').classList.toggle('hidden',k!=='gal');
+ $('[data-pane="set"]').classList.toggle('hidden',k!=='set');
+})});
+var STL={new:'جدید',approved:'تأیید شده',rejected:'رد شده'};
+function confirmBtn(btn,label,fn){var armed=false,tm=null;btn.addEventListener('click',function(){if(!armed){armed=true;btn.textContent='مطمئنی؟ دوباره بزن';tm=setTimeout(function(){armed=false;btn.textContent=label},3000)}else{clearTimeout(tm);fn()}})}
+function renderList(){
+ var all=DATA[curTab],list=$('#rlist');list.textContent='';
+ var q=en($('#rSearch').value).trim().toLowerCase(),f=$('#rFilter').value;
+ var c={new:0,approved:0,rejected:0};all.forEach(function(x){c[x.r.status||'new']=(c[x.r.status||'new']||0)+1});
+ var st=$('#stats');st.textContent='';
+ [['کل',all.length],['جدید',c.new],['تأیید شده',c.approved],['رد شده',c.rejected]].forEach(function(x){st.append(el('div',{cls:'stat'},el('b',{text:fa(x[1])}),x[0]))});
+ var shown=all.filter(function(x){var r=x.r;if(f&&(r.status||'new')!==f)return false;if(!q)return true;return JSON.stringify(r).toLowerCase().indexOf(q)>-1});
+ $('#rEmpty').classList.toggle('hidden',shown.length>0);
+ shown.forEach(function(x){
+  var r=x.r,s=r.status||'new',card=el('div',{cls:'rc'}),info=el('div'),meta=el('div',{cls:'meta'});
+  if(curTab==='khadem'){
+   info.append(el('h4',{text:r.first+' '+r.last+' ('+fa(r.age)+' ساله)'}));
+   meta.append(el('span',{text:'کمیته: '+(r.committee||'—')}),el('span',{text:'ولی: '+r.parent}),el('span',{dir:'ltr',text:r.parentPhone}));
+   if(r.childPhone)meta.append(el('span',{dir:'ltr',text:'نوجوان: '+r.childPhone}));
+   if(r.eitaa)meta.append(el('span',{dir:'ltr',text:r.eitaa}));
+   if(r.city)meta.append(el('span',{text:'شهر: '+r.city}));
+   if(r.note)meta.append(el('span',{text:'توضیح: '+r.note}));
+  }else{
+   info.append(el('h4',{text:r.name+' (پایه '+r.grade+')'}));
+   meta.append(el('span',{text:r.role}),el('span',{dir:'ltr',text:r.phone}));
+  }
+  meta.append(el('span',{text:new Date(r.createdAt||0).toLocaleString('fa-IR')}));
+  info.append(meta);
+  var acts=el('div',{cls:'acts2'});
+  if(r.code)acts.append(el('span',{cls:'pill code',text:r.code}));
+  acts.append(el('span',{cls:'pill '+s,text:STL[s]||s}));
+  var sel=el('select',{cls:'in','aria-label':'تغییر وضعیت'});
+  Object.keys(STL).forEach(function(k){var o=el('option',{value:k,text:STL[k]});if(k===s)o.selected=true;sel.append(o)});
+  sel.addEventListener('change',function(){var p={items:{}};p.items[x.rid]={status:sel.value};DB.doc(x.col+'/'+x.uid).update(p).catch(function(){})});
+  var del=el('button',{cls:'btn red small',type:'button',text:'حذف'});
+  confirmBtn(del,'حذف',function(){var p={items:{}};p.items[x.rid]={'__delete__':true};DB.doc(x.col+'/'+x.uid).update(p).catch(function(){})});
+  acts.append(sel,del);card.append(info,acts);list.append(card);
+ });
+}
+$('#rSearch').addEventListener('input',renderList);$('#rFilter').addEventListener('change',renderList);
+function csvCell(v){v=String(v==null?'':v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}
+$('#csvBtn').addEventListener('click',function(){
+ var rows;
+ if(curTab==='khadem'){rows=[['کد','نام','نام خانوادگی','سن','کمیته','شهر','نام ولی','موبایل ولی','موبایل نوجوان','ایتا','توضیحات','وضعیت','تاریخ']];
+  DATA.khadem.forEach(function(x){var r=x.r;rows.push([r.code,r.first,r.last,r.age,r.committee,r.city,r.parent,r.parentPhone,r.childPhone,r.eitaa,r.note,STL[r.status||'new'],new Date(r.createdAt||0).toISOString()])})}
+ else{rows=[['کد','نام و نام خانوادگی','پایه','موبایل','نحوه حضور','وضعیت','تاریخ']];
+  DATA.etikaf.forEach(function(x){var r=x.r;rows.push([r.code,r.name,r.grade,r.phone,r.role,STL[r.status||'new'],new Date(r.createdAt||0).toISOString()])})}
+ var txt='﻿'+rows.map(function(r){return r.map(csvCell).join(',')}).join('\n');
+ var box=$('#csvBox');box.value=txt;box.classList.remove('hidden');var b=$('#csvBtn');
+ try{navigator.clipboard.writeText(txt).then(function(){b.textContent='کپی شد. در اکسل یا Google Sheets پیست کن'},function(){box.select();b.textContent='متن را انتخاب و کپی کن'})}catch(e){box.select();b.textContent='متن را انتخاب و کپی کن'}
+});
+
+/* gallery admin */
+function renderAdminGallery(){
+ var g=$('#agrid');g.textContent='';
+ if(!galleryItems.length){g.append(el('div',{cls:'empty',style:'grid-column:1/-1',text:'هنوز تصویری بارگذاری نشده.'}));return}
+ galleryItems.forEach(function(x){
+  var card=el('div',{cls:'ag'}),im=el('img',{src:'/_blob/'+encodeURIComponent(x.assetId),alt:x.caption||''});
+  var cap=el('input',{cls:'in',value:x.caption||'',placeholder:'توضیح...',maxlength:'120','aria-label':'توضیح عکس'});
+  cap.addEventListener('change',function(){DB.doc('gallery/'+x.id).update({caption:cap.value.trim()}).catch(function(){})});
+  var del=el('button',{cls:'btn red small',type:'button',text:'حذف'});
+  confirmBtn(del,'حذف',async function(){try{await DB.doc('gallery/'+x.id).delete();if(ASSETS)await ASSETS.delete(x.assetId)}catch(e){}});
+  card.append(im,el('div',{cls:'b'},cap,del));g.append(card);
+ });
+}
+function shrink(file){
+ return new Promise(function(res){
+  if(!/^image\/(jpeg|png|webp)$/.test(file.type)){res(file);return}
+  var img=new Image(),u=URL.createObjectURL(file);
+  img.onload=function(){
+   var m=1800,s=Math.min(1,m/Math.max(img.width,img.height));
+   if(s===1&&file.size<1.5*1024*1024){URL.revokeObjectURL(u);res(file);return}
+   var c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);
+   c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);
+   c.toBlob(function(b){res(b||file)},'image/jpeg',.86);
+  };
+  img.onerror=function(){URL.revokeObjectURL(u);res(file)};img.src=u;
+ });
+}
+async function uploadFiles(files){
+ var msg=$('#upMsg');
+ if(!CAN_ADMIN||!ASSETS||!DB){msg.textContent='این حساب اجازه بارگذاری ندارد. با حساب مالک سایت وارد شو.';msg.style.color='var(--bad)';return}
+ var ok=0,bad=0;
+ for(var i=0;i<files.length;i++){
+  var f=files[i];if(!/^image\//.test(f.type)){bad++;continue}
+  msg.style.color='var(--mute)';msg.textContent='در حال بارگذاری '+fa(i+1)+' از '+fa(files.length)+'...';
+  try{var blob=await shrink(f);var a=await ASSETS.upload(blob);await DB.collection('gallery').add({assetId:a.id,caption:$('#capIn').value.trim(),createdAt:Date.now()});ok++}catch(e){bad++}
+ }
+ msg.style.color=bad?'var(--bad)':'var(--ok)';
+ msg.textContent=fa(ok)+' عکس بارگذاری شد'+(bad?' و '+fa(bad)+' مورد ناموفق بود.':'.');
+}
+var upl=$('#upl'),fin=$('#fileIn');
+upl.addEventListener('click',function(){fin.click()});
+upl.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fin.click()}});
+fin.addEventListener('change',function(){uploadFiles(Array.prototype.slice.call(fin.files));fin.value=''});
+upl.addEventListener('dragover',function(e){e.preventDefault();upl.classList.add('over')});
+upl.addEventListener('dragleave',function(){upl.classList.remove('over')});
+upl.addEventListener('drop',function(e){e.preventDefault();upl.classList.remove('over');uploadFiles(Array.prototype.slice.call(e.dataTransfer.files))});
+
+/* settings */
+$('#cfgSave').addEventListener('click',async function(){
+ var m=$('#cfgMsg');
+ if(!CAN_ADMIN||!DB){m.style.color='var(--bad)';m.textContent='این حساب اجازه ذخیره ندارد.';return}
+ try{await DB.doc('site/config').set({open:$('#cfgOpen').checked,etkOpen:$('#cfgEtkOpen').checked,notice:$('#cfgNotice').value.trim(),date:$('#cfgDate').value||'2026-12-22'});m.style.color='var(--ok)';m.textContent='ذخیره شد.'}
+ catch(e){m.style.color='var(--bad)';m.textContent='ذخیره نشد. دوباره امتحان کن.'}
+});
+
+/* ---------- boot ---------- */
+renderGallery();applyCfg();setStep(1);
+(async function(){
+ DB=await getCap('db');USER=await getCap('user');ASSETS=await getCap('assets');
+ try{MYID=USER&&USER.id?await USER.id():null}catch(e){MYID=null}
+ if(!DB)return;
+ try{DB.collection('gallery').orderBy('createdAt','desc').onSnapshot(function(s){
+  galleryItems=s.docs.map(function(d){var x=d.data()||{};x.id=d.id;return x}).filter(function(x){return x.assetId});
+  renderGallery();if(adminOpen)renderAdminGallery();
+ },function(){})}catch(e){}
+ try{DB.doc('site/config').onSnapshot(function(s){var d=s.exists?(s.data()||{}):{};cfg={open:d.open!==false,etkOpen:d.etkOpen!==false,notice:d.notice||'',date:d.date||'2026-12-22'};applyCfg();if(adminOpen)fillCfg()},function(){})}catch(e){}
+})();
+})();
+</script>
+</body>
+</html>
